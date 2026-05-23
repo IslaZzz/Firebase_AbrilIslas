@@ -9,6 +9,8 @@ activityCompose = "1.13.0"
 kotlin = "2.0.21"
 composeBom = "2024.09.00"
 navigationCompose = "2.7.7"
+coil = "2.7.0"
+firebaseFirestoreKtx = "26.3.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -27,6 +29,9 @@ androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-te
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
 firebase-auth = {module = "com.google.firebase:firebase-auth-ktx"}
 androidx-navigation-compose = {module = "androidx.navigation:navigation-compose", version.ref="navigationCompose"}
+firebase-firestore = {module= "com.google.firebase:firebase-firestore"}
+coil = {module = "io.coil-kt:coil-compose", version.ref = "coil"}
+firebase-firestore-ktx = { group = "com.google.firebase", name = "firebase-firestore-ktx", version.ref = "firebaseFirestoreKtx" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
